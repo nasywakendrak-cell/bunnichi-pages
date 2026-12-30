@@ -2,6 +2,8 @@
 
 Website buku interaktif Bunnichi, diterbitkan melalui GitHub Pages.
 
+Situs: https://nasywakendrak-cell.github.io/bunnichi-pages/
+
 ## Menyiapkan ulasan dan masukan bersama
 
 1. Buat Google Spreadsheet baru, lalu buka **Extensions → Apps Script**.
